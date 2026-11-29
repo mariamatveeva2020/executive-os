@@ -5,7 +5,7 @@ Executive OS is an AI assistant system for an executive assistant who supports t
 ## Modules
 
 1. **Meeting prep** (v1, in progress)
-2. **Attendee research**
+2. **Attendee research** (v1): the `attendee-research` Claude skill writes a half-page profile of each meeting attendee from public, work-related sources, with a source link for every fact. [Sample output](02.AttendeeResearch/outputs/attendee-research-sample.md)
 3. **Scheduling**
 4. **Notes and follow-up**
 5. **Board support**
